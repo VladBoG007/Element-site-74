@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Concert+One&family=Kanit:wght@300&family=Oswald:wght@300&family=Patrick+Hand+SC&family=Satisfy&display=swap");
+body{
+	display: flex;
+	font-family: "Concert One", cursive;
+	min-height: 100vh;
+	background: white;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+.flip_letters{
+	position: relative;
+}
+.flip_letters span{
+	font-size: 10rem;
+	position: relative;
+	display: inline-block;
+	color: black;
+	animation: flip 2s infinite;
+	animation-delay: calc(0.2s * var(--flip));
+}
+@keyframes flip{
+	0%,
+	80%{
+		transform: rotateY(360deg);
+	}
+}
